@@ -1,0 +1,17 @@
+{
+  "name": "discord-economy-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "@discordjs/voice": "^0.17.0",
+    "play-dl": "^1.9.7",
+    "@discordjs/opus": "^0.9.0",
+    "libsodium-wrappers": "^0.7.15",
+    "pg": "^8.13.3",
+    "dotenv": "^16.4.7"
+  }
+}
